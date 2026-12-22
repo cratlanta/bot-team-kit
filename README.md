@@ -12,7 +12,7 @@ This kit is our own notes on how we use Grok Bot. It is not affiliated with, end
 
 ## The story
 
-In October 2026, **Nana Carley** started with no coding experience and no AI experience. Since then, Grok Bot helpers have worked for her in small teams. They build websites, check each other's work, write, make videos and keep records.
+In October 2026, **Nana** started with no coding experience and no AI experience. Since then, Grok Bot helpers have worked for her in small teams. They build websites, check each other's work, write, make videos and keep records.
 
 It did not go smoothly at first. The real problem was **memory**. Over a long job, a bot can forget what it was told, mix up two jobs, or redo work that was already finished. Left alone, that wastes time and causes mistakes.
 
