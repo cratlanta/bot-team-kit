@@ -1,11 +1,11 @@
-# First 48 hours: stand up a clean two-team bot setup
+# First 48 hours: stand up a clean small-team bot setup
 
 One page. Do it in order. Each step ends with something you can open, so you know it is really done.
 
 ## Hour 0 to 2: decide, in writing
 
 - [ ] **Name the owner.** One human who approves everything that goes live, costs money, reaches a customer or deletes something.
-- [ ] **Pick two teams, no more.** Write one line per team: what it owns. If a job has no owner, it waits.
+- [ ] **Start with a few teams, no more than you can keep in step.** Write one line per team: what it owns. If a job has no owner, it waits.
 - [ ] **Pick the one list.** One file or page. Write its location at the top of the rules.
   *Proof: the list exists and its link opens.*
 

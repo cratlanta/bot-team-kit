@@ -78,7 +78,7 @@ Until step 4 and step 5 pass, a new boss changes nothing.
 
 ## Backups
 
-- Back up nightly. A failed backup is fixed that day.
+- Back up nightly to storage outside the bots' computer (ours goes to Dropbox). A failed backup is fixed that day.
 - Copy each bot's rules and notes once a month.
 - Only call a copy "the best one" after a day or two of clean runs.
 - Keep sign-in details away from the files they protect.
