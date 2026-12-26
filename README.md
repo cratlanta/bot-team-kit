@@ -12,13 +12,13 @@ This kit is our own notes on how we use Grok Bot. It is not affiliated with, end
 
 ## The story
 
-In October 2026, **Nana** started with no coding experience and no AI experience. Since then, Grok Bot helpers have worked for her in small teams. They build websites, check each other's work, write, make videos and keep records.
+In October 2026, **Nana** started with no coding experience and no AI experience. Since then, Grok Bot helpers have worked for her in teams. Today there are four Grok Bot teams, with about 10 active bots each. Each team is on its own account. They build websites, check each other's work, write, make videos and keep records.
 
 It did not go smoothly at first. The real problem was **memory**. Over a long job, a bot can forget what it was told, mix up two jobs, or redo work that was already finished. Left alone, that wastes time and causes mistakes.
 
 The fix was not a clever tool. It was a few boring habits:
 
-1. **Rules that every bot always has in front of it**, so the rules live in a file and in each bot's own instructions, not in a bot's head.
+1. **One shared rules file** that every bot reads first, every job, so the rules live in a file, not in a bot's head.
 2. **A read-first habit.** Every session starts by reading the owner's notes, the rules, the one task list and the mistakes log.
 3. **Daily logs.** Every step gets written down as it happens.
 4. **One task board.** One list for everything, so nothing hides in a chat.
@@ -29,9 +29,9 @@ The fix was not a clever tool. It was a few boring habits:
 | File | What it's for |
 |---|---|
 | [`examples/minimal-starter.md`](examples/minimal-starter.md) | Six rules, a proof gate and a one-list table you can paste in about 2 minutes |
-| [`docs/memory-loss-before-after.md`](docs/memory-loss-before-after.md) | A real failure of ours (rules piling up, bots out of step) and the fix we are rolling out |
-| [`docs/first-48-hours.md`](docs/first-48-hours.md) | One-page checklist to stand up a clean two-team setup |
-| `core-rules.md` | Our first set of 8 rules (December 7, 2026). The starter above is the shorter newer version |
+| [`docs/memory-loss-before-after.md`](docs/memory-loss-before-after.md) | A real failure of ours (rules piling up, bots out of step) and the fix we put in place on December 24 |
+| [`docs/first-48-hours.md`](docs/first-48-hours.md) | One-page checklist to stand up a clean small-team setup |
+| `core-rules.md` | Our first set of 8 rules (December 7, 2026), kept as history. The starter above is the shorter newer version |
 | `memory-loss-fix.md` | How to keep bots from forgetting, and how a new boss takes over safely |
 | `daily-checklist.md` | The morning check and the before-you-send check |
 | `team-roles.md` | The jobs on our team, described simply |
@@ -55,7 +55,9 @@ The fix was not a clever tool. It was a few boring habits:
 
 ## A note on honesty
 
-This is what has worked, and not worked, for us since October 2026. We are still learning, and we still make mistakes. Our own rulebook grew to 82 rules before we cut it back, which is why the starter has six. We have not measured how well the six-rule version works yet. We write mistakes down, which is the point of `lessons-learned.md`.
+This is what has worked, and not worked, for us since October 2026. We are still learning, and we still make mistakes. Our own rulebook grew to 82 rules before we cut it back, which is why the starter has six. On December 24, 2026 we moved all four teams to one shared rules file. We have not measured how well that works yet.
+
+On December 25, 2026 we tested whether the work could be picked up again using only GitHub and Dropbox. It was a partial pass: the work, rules and code were found, but some setup, such as the routine instructions and the current team plan, still lived only inside Grok Bot. We write mistakes down, which is the point of `lessons-learned.md`.
 
 ## What's left out
 

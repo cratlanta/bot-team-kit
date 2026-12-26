@@ -1,6 +1,6 @@
 # Memory loss and rule drift: a real before and after
 
-Honest note first: this is what happened to us between October and December 2026. The "after" below is a fix we have written and are rolling out. We have not yet run it long enough to say it works, and we will update this page when we know.
+Honest note first: this is what happened to us between October and December 2026. On December 24, 2026 we replaced the pile of rules with one shared rules file for all four teams. We have not yet run it long enough to say it works, and we will update this page when we know.
 
 ## Before (what actually went wrong)
 
@@ -20,23 +20,24 @@ The cost was the owner's time: cleaning up false "done" reports and answering th
 
 The first version of this kit (`core-rules.md`, `memory-loss-fix.md`) gave eight core rules, a read-first list and a daily checklist. It reduced some repeat mistakes. It did not stop the rule pile from growing, because it asked bots to *read* files at the start of each session, and a bot that has lost its memory may not read the right file.
 
-## After (the fix we are rolling out December 14)
+## After (what we put in place on December 24)
 
 | Problem | Replacement |
 |---|---|
-| 82 rules in five places | One short file of six rules. Old rule files are moved to an `archive/` folder, not kept alongside |
-| Bots forgetting to read the file | The six rules are pasted into each bot's own instructions, so they are always in context. One master copy is kept in the team board's knowledge folder |
+| 82 rules in five places | One shared rules file for all four teams. Old rules files are moved to an `archive/` folder, not kept alongside |
+| Bots forgetting to read the file | Every bot reads the one rules file first, every job. New rules go only in that file, and a new rule replaces the old one it covers |
 | Five question formats | One format: one topic, one short sentence, your recommendation in the same breath, then stop |
 | Several trackers | One list. The others are frozen on the switch-over day |
 | "Done" with no proof | A done line must carry proof: a link that opens, a screenshot, or a file name + location + md5 |
 | Old bot profiles | Every surviving bot's profile is rewritten in the same pass |
-| Four teams | Two teams, so fewer bots to keep in step |
+| Four teams | Still four teams, about 10 active bots each, each on its own account. They coordinate through the one rules file and a jobs folder. We plan to cut back to two teams later |
 
 You can copy the six rules from [examples/minimal-starter.md](../examples/minimal-starter.md).
 
 ## What we do not know yet
 
-- Whether six rules in a profile will hold better than eight in a file. Our test is simple: fewer false "done" reports and fewer repeated questions over the next two weeks.
+- Whether one shared rules file holds better than the old pile. Our test is simple: fewer false "done" reports and fewer repeated questions.
 - Whether going from four teams to two helps or just moves the problem.
+- Whether we could recover if Grok Bot itself failed. Our December 25 recovery test was a partial pass: the work, rules and code were found in GitHub and Dropbox, but some setup still lived only inside Grok Bot.
 
 We will add the result here, good or bad.
